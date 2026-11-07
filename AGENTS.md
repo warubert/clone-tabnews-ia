@@ -1,0 +1,24 @@
+# Projeto
+
+Aplicacao web minimalista em Next.js que exibe uma lista centralizada de nomes.
+
+## Stack e estrutura
+
+- Next.js 16 com App Router e React 19.
+- `app/page.js` define a pagina inicial.
+- `app/layout.js` define o layout raiz, idioma e metadados.
+- `app/globals.css` contem os estilos globais.
+- Mantenha componentes como funcoes e use JavaScript, salvo necessidade clara de migracao.
+
+## Desenvolvimento
+
+- `npm run dev` inicia o servidor de desenvolvimento.
+- `npm run build` gera e valida o build de producao.
+- `npm run start` serve o build de producao.
+
+## Convencoes
+
+- Prefira a estrutura do App Router em `app/` para novas rotas e layouts.
+- Mantenha a interface simples e responsiva.
+- Atualize `package-lock.json` ao alterar dependencias.
+- Execute `npm run build` ao mudar codigo de aplicacao.
