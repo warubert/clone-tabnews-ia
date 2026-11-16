@@ -4,6 +4,8 @@
 
 body {
   margin: 0;
+  color: #172033;
+  background: #f5f7fb;
   font-family: Arial, sans-serif;
 }
 
@@ -11,13 +13,64 @@ main {
   display: grid;
   min-height: 100vh;
   place-items: center;
+  padding: 2rem;
 }
 
-ul {
-  padding: 0;
+.construction-card {
+  width: min(100%, 42rem);
+  padding: clamp(2rem, 6vw, 4rem);
   margin: 0;
-  list-style: none;
   text-align: center;
-  font-size: clamp(2rem, 6vw, 5rem);
-  font-weight: bold;
+  background: #fff;
+  border-radius: 1.5rem;
+  box-shadow: 0 1.5rem 4rem rgb(23 32 51 / 12%);
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: #3d5afe;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  line-height: 1;
+}
+
+.description {
+  max-width: 34rem;
+  margin: 1.5rem auto;
+  color: #526075;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  line-height: 1.6;
+}
+
+.contents-count {
+  margin: 2rem 0 1.5rem;
+  color: #172033;
+  font-size: 1rem;
+}
+
+.contents-count strong {
+  color: #3d5afe;
+  font-size: 1.5rem;
+}
+
+.official-link {
+  display: inline-block;
+  padding: 0.875rem 1.25rem;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  background: #3d5afe;
+  border-radius: 0.5rem;
+}
+
+.official-link:hover,
+.official-link:focus-visible {
+  background: #2946e8;
 }
