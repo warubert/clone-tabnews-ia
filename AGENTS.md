@@ -14,6 +14,8 @@ Aplicacao web minimalista em Next.js que exibe uma lista centralizada de nomes.
 
 - `npm run dev` inicia o servidor de desenvolvimento.
 - `npm run build` gera e valida o build de producao.
+- `npm run lint` executa o ESLint.
+- `npm run format` formata os arquivos com o Prettier.
 - `npm run start` serve o build de producao.
 
 ## Convencoes
@@ -21,4 +23,6 @@ Aplicacao web minimalista em Next.js que exibe uma lista centralizada de nomes.
 - Prefira a estrutura do App Router em `app/` para novas rotas e layouts.
 - Mantenha a interface simples e responsiva.
 - Atualize `package-lock.json` ao alterar dependencias.
+- Execute `npm run format` antes de finalizar alteracoes.
+- Execute `npm run lint` para validar o codigo sem corrigir automaticamente os problemas.
 - Execute `npm run build` ao mudar codigo de aplicacao.
