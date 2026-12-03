@@ -6,7 +6,8 @@
     "build": "next build",
     "format": "prettier --write .",
     "lint": "eslint .",
-    "start": "next start"
+    "start": "next start",
+    "prepare": "husky"
   },
   "dependencies": {
     "next": "16.2.12",
@@ -17,6 +18,8 @@
   "devDependencies": {
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.3",
     "prettier": "^3.10.1"
   }
 }
