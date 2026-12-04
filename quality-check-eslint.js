@@ -1,4 +1,4 @@
 /* eslint no-undef: error */
-const value = intentionallyMissingValue;
+const value = "quality checks";
 
 export default value;
