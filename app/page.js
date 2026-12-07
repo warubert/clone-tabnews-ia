@@ -36,7 +36,7 @@ export default async function Home() {
       <ConfettiAnimation />
       <section className="construction-card" aria-labelledby="page-title">
         <p className="eyebrow">TabNews</p>
-        <h1 id="page-title">Em Contrução</h1>
+        <h1 id="page-title">Em Construção</h1>
         <p className="description">
           Estamos nesse exato momento recontruindo o Tabnews, um lugar na
           internet para quem traabalha com tecnologia e precisa consumir
