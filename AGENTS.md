@@ -23,6 +23,7 @@ Aplicacao web minimalista em Next.js que exibe uma lista centralizada de nomes.
 - Prefira a estrutura do App Router em `app/` para novas rotas e layouts.
 - Mantenha a interface simples e responsiva.
 - Atualize `package-lock.json` ao alterar dependencias.
+- Toda rota nova deve incluir um teste E2E que acesse o servidor HTTP e as dependencias reais.
 - Execute `npm run format` antes de finalizar alteracoes.
 - Execute `npm run lint` para validar o codigo sem corrigir automaticamente os problemas.
 - Execute `npm run build` ao mudar codigo de aplicacao.
