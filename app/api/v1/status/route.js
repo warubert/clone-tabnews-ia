@@ -17,10 +17,7 @@ export async function GET() {
     return Response.json({
       updated_at: new Date().toISOString(),
       dependencies: {
-        database: {
-          ...database,
-          version: "18.0",
-        },
+        database,
       },
     });
   } catch (error) {

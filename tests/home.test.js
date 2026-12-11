@@ -113,8 +113,4 @@ describe("servidor de produção", () => {
     );
     expect(body.dependencies.database.opened_connections).toBeGreaterThan(0);
   });
-
-  it("registra o cenário de verificação do pipeline", async () => {
-    await fetch(`${baseUrl}/api/v1/status`);
-  });
 });
