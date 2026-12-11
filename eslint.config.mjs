@@ -1,8 +1,18 @@
 import { defineConfig, globalIgnores } from "eslint/config";
 import nextVitals from "eslint-config-next/core-web-vitals";
+import vitest from "eslint-plugin-vitest";
 
 const eslintConfig = defineConfig([
   ...nextVitals,
+  {
+    files: ["tests/**/*.js"],
+    plugins: {
+      vitest,
+    },
+    rules: {
+      ...vitest.configs.recommended.rules,
+    },
+  },
   globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts"]),
 ]);
 
