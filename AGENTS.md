@@ -27,3 +27,9 @@ Aplicacao web minimalista em Next.js que exibe uma lista centralizada de nomes.
 - Execute `npm run format` antes de finalizar alteracoes.
 - Execute `npm run lint` para validar o codigo sem corrigir automaticamente os problemas.
 - Execute `npm run build` ao mudar codigo de aplicacao.
+
+## Fluxo de trabalho
+
+- Siga o GitHub Flow: toda alteracao e feita em uma branch propria e integrada a `main` via pull request.
+- Sempre crie a branch a partir da `main` atualizada (`git checkout main && git pull` antes de `git checkout -b <branch>`).
+- Depois do merge, apague a branch local e a remota.
